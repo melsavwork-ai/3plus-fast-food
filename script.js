@@ -197,6 +197,12 @@ const menu = [
                 description: "فیله مرغ-سالاد کلم-سیب زمینی-نون مک",
                 price: 1450000,
                 image: "assets/products/24.jpg"
+            },
+            {
+                name: "قارچ سوخاری",
+                description: "-",
+                price: 530000,
+                image: "assets/products/31.jpg"
             }
         ]
     },
